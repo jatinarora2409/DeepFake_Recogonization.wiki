@@ -1,0 +1,37 @@
+# Deepfake Detection using Deep learning 
+
+Deepfakes are videos and images which are generated using the combination of autoencoders and generative adversarial networks. These images and videos are synthetic videos which look highly similar to the real videos. Specifically for celebrities and politicians, who have a high number of images available on the internet, creating deepfakes has become a very easy process using applications available on the internet.  With the improvement in  GANs and autoencoders,  deepfakes are becoming very difficult to detect with human eyes and even by the state-of-art deepfake detection techniques. It is not difficult to list down the dangers of deepfake videos and images. With the spreading of false compelling aggressive speech by popular world figures, it can easily become an issue to world security leading to civil unrest and damaging public image. In many cases, videos and images are produced as evidence in matters of law. Deepfakes if not detected, can induce false bias in law. Other than the above two examples,  many other negative impacts of deepfake like false images for military analysis exists. We will concentrate on a subset of videos that involve manipulation of the actors’ faces, which can either be expression manipulation or identity manipulation.  Faces are of special interest since they play a central role in human communication as the face of a person can emphasize a message or it can even convey a message just in itself.
+
+## Why is the problem motivating and hard?
+
+To see an example: https://www.youtube.com/watch?v=fqye4Cw0EF0 is a deepfake from star trek seeing, with actors replaced with Jeff Bezos and Elon Musk fakes. Who can say, this is a deepfake video? 
+
+**Seeing is believing is no more true.** We are not able to trust anything we see or hear. Today, deepfakes are becoming so natural and strong that it is next to impossible to completely detect forgery with machines, leave alone naked eyes.  The thing to worry about -  " Theoretically if you gave a GAN all the techniques we know to detect it, it could pass all of those techniques. We don't know if there's a limit. It's unclear. " statement to MIT Technology Revie by DARPA Program manager  At the end of the day, the hype around deep fakes may be the greatest protection we have. The fact that we know, a video can be forged can protect us from trusting any video.
+
+We believe that it is only a matter of time before it will become impossible to detect deepfakes. After all, a video is a set of pixels/numbers. 
+
+
+## Project Goal
+
+**The goal of the project is to explore different computer vision methods coupled with deep learning networks to find patterns and inconsistencies in the deepfake videos. **
+
+
+
+
+## State of the art 
+With the popularity gained by deepfakes, it has attracted many researchers and top companies with likes of Google, Facebook, Amazon. A good amount of research in the last two-three years has been focused on the facial artifacts of a person’s face. Lead-ing Research in UC Berkeley and USC is on the same lines, recognizing the speaking and movement pattern of a single in-dividual from her true videos and comparing the model with questionable videos to check its authenticity. The problem with this approach is that, with the increase in the dataset and computational power, eventually deepfakes are going to be highly close to the real videos that even detecting facial artifacts will start failing.
+
+## State of the art 
+
+
+## Implementation
+
+## Experiments 
+
+## Results
+
+## Difficulties and Challenges
+
+## Future Work
+
+## Conclusion 
