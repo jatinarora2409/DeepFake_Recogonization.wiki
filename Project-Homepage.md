@@ -16,6 +16,9 @@ We believe that it is only a matter of time before it will become impossible to 
 **The goal of the project is to explore different computer vision methods coupled with deep learning networks to find patterns and inconsistencies in the deepfake videos. **
 
 ## How are deepfakes Generated? 
+![](https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfake.png)
+Image Reference : https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
+
 
 
 
