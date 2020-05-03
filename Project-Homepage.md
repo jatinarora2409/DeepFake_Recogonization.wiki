@@ -21,11 +21,11 @@ Image Reference : https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
 The deep fakes video generation is a 2 step process. 
 
-1. Training 2 Autoencoders
+1. **Training 2 Autoencoders** : 
 Two autoencoders are trained with 2 datasets, one set of data of person say A in the video, and one says B with whose's face the A will be replaced. Encoders share the same parameters, so they take note of the same features. The decoders are trained separately.  **The encoders as they have the same parameters will note similar features of the face.**
 
 
-2. Generation 
+2. **Generation** :
 Once we have the encoder and both the decoders, we use the face from the video frame, encode it using the common encoder and decode with the decoder of face A. This will replace the face B, with a face looking highly similar to A. 
 
 
