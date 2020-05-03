@@ -6,7 +6,11 @@ Deepfakes are videos and images which are generated using the combination of aut
 
 ## Datasets
 
+
+
 ## State of the art 
+With the popularity gained by deepfakes, it has attracted many researchers and top companies with likes of Google, Facebook, Amazon. A good amount of research in the last two-three years has been focused on the facial artifacts of a person’s face. Lead-ing Research in UC Berkeley and USC is on the same lines, recognizing the speaking and movement pattern of a single in-dividual from her true videos and comparing the model with questionable videos to check its authenticity. The problem with this approach is that, with the increase in the dataset and computational power, eventually deepfakes are going to be highly close to the real videos that even detecting facial artifacts will start failing.
+
 
 ## Implementation
 
