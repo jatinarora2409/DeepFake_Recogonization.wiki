@@ -94,6 +94,7 @@ a. Cropped Faces Frame Sequences<br />
 b. Laplacian Filter <br />
 
 ![](https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfake_2.png)
+Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
 5. Xception + 2 Dense Layers: 
 
