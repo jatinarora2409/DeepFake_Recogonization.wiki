@@ -78,19 +78,12 @@ c. Laplacian Filter Frames<br />
 
 3. InceptionV3 + LSTM: We used a pre-trained on ImageNet InceptionV3 to get a 2048 length vector from each image frame and passed it to 12 LSTM cells. We tested the model with Cropped Sequence of Face Frames
 
-4. CNN + LSTM: This the model we created ourselves without any pre-trained weights and tested with various features. The model consisted of a 24,48,64 layer CNN layer, 64 LSTM Cells connected 1024 node Fully Connected Layer, followed by 2 output nodes. We used various features: </br>
-a. Cropped Faces Frame Sequences
-b. Laplacian Filter 
+4. CNN + LSTM: This the model we created ourselves without any pre-trained weights and tested with various features. The model consisted of a 24,48,64 layer CNN layer, 64 LSTM Cells connected 1024 node Fully Connected Layer, followed by 2 output nodes. We used various features: <br />
+a. Cropped Faces Frame Sequences<br />
+b. Laplacian Filter <br />
 
 
 5. Xception + 2 Dense Layers: 
-
-
-###Features Used 
-1. Cropped Faces: 
-3. PSNR Frames with CNN: 
-4. Laplacian Frames of Images
-
 
 ## Results
 Due to limited Resources with only 1 GPU available, we were able to do 
