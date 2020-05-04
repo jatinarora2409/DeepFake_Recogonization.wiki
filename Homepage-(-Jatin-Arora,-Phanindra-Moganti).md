@@ -109,9 +109,9 @@ Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 We trained the models on 300 videos with 80 frames from each video ( 24000 images/frames). The accuracy for both the models hovered around 53-55%. 
 
 **CNN + LSTM Result:** 
-We trained the model on 300 videos with 40 frames from each video (12000 images/frames). First, we trained on cropped faces sequences and laplacian filter 
+We trained the model on 300 videos with 40 frames from each video (12000 images/frames). First, we trained on cropped faces sequences and laplacian filter <br />
 For Cropped Faces, the accuracy was limited to _53%_
-With Laplacian Filter, the accuracy increased to _60%_
+With Laplacian Filter, the accuracy increased to _60%_<br />
 *NOTE: Laplacian filter can be handy in creating feature vectors when detecting frames for forgery* 
  
 **InceptionV3 + 2 Dense Layers Results:**
