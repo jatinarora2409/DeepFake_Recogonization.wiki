@@ -99,17 +99,25 @@ b. Laplacian Filter <br />
 
 
 ## Results
-Due to limited Resources with only 1 GPU available, we were able to train on limited number of videos only. We trained the InceptionV3+LSTM model and 
 
-Results 
-* We trained LST
+CNN + LSTM Result: 
+
+We trained the model on 300 videos with 40 frames from each video. First, we trained on cropped faces sequences and laplacian filter 
+
+Without Normalization: 
+For Cropped Faces, the accuracy was limited to 53%
+With Laplacian Filter, the accuracy increased to 60%
+ 
+With Normalization: 
+
+
 
 ## Difficulties and Challenges
+* Due to limited Resources with only 1 GPU available, we were able to train on a limited number of videos for most of the models. The training with 1 GPU use to take a lot of time, therefore we couldn't do much hit and trial with various features. 
 
-We faced numerous difficulties 
+* The main goal of our project was to explore various to test various features we can find in videos, but most of the time went in setting up the machine learning environment and models.
 
-## Future Work
+In future work, we would like to set up a machine learning env online, where researchers can submit scripts to get features out of frames and use those for training learning models. We believe that this product will help FastTrack the research and can be packaged as a product. 
 
-We were limited by the time and res
 
 ## Conclusion 
