@@ -180,3 +180,9 @@ The model gets this one wrong (0.45) although 0.45 is pretty close to the thresh
 
 In future work, we would like to set up a machine learning env online, where researchers can submit scripts to get features out of frames and use those for training learning models. We believe that this product will help FastTrack the research and can be packaged as a product. 
 
+## Conclusions
+* Neural Networks tested here are definitely picking up a signal and are able to identify forgeries with decent accuracy.
+* We Need a much larger dataset to see >90% accuracy, as reported by the FaceForensics team. The dataset may be too constrained in the type of videos though
+* We will need some authentication scheme for videos to catch such forgeries as Deepfakes keep getting better.
+
+
