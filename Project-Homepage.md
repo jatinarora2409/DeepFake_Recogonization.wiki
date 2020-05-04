@@ -78,35 +78,35 @@ Below is the list of all models, we have run our experiments on. <br />
 
 ### Models Tested 
 
-1. CNN - We passed 40 frames/videos from 10 videos with each frame labeled separately. The model consists of 3 layers, 64 filters, 32 filters, and an output layer of 2 nodes. Different features used with the CNN model <br />
+1. **CNN** - We passed 40 frames/videos from 10 videos with each frame labeled separately. The model consists of 3 layers, 64 filters, 32 filters, and an output layer of 2 nodes. Different features used with the CNN model <br />
 a. Cropped Faces Frames<br />
 b. Peak to Signal Noise Ratio Frames<br />
 c. Laplacian Filter Frames<br />
  
-2. RNN - Similar to CNN Model, we used 10 videos only for training with labeling each video as deepfake or original. **We used the model ResNet50.** We tested with the  feature of a sequence of 40 frames Cropped Faces from each video
+2. **RNN** - Similar to CNN Model, we used 10 videos only for training with labeling each video as deepfake or original. **We used the model ResNet50.** We tested with the  feature of a sequence of 40 frames Cropped Faces from each video
 
-3. InceptionV3 + LSTM: We used a pre-trained on ImageNet InceptionV3 to get a 2048 length vector from each image frame and passed it to 12 LSTM cells. We tested the model with Cropped Sequence of Face Frames
+3. **InceptionV3 + LSTM**: We used a pre-trained on ImageNet InceptionV3 to get a 2048 length vector from each image frame and passed it to 12 LSTM cells. We tested the model with Cropped Sequence of Face Frames
 
-4. CNN + LSTM: This the model we created ourselves without any pre-trained weights and tested with various features. The model consisted of a 24,48,64 layer CNN layer, 64 LSTM Cells connected 1024 node Fully Connected Layer, followed by 2 output nodes. 
-
-![](https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfake_2.png)
+4. **CNN + LSTM**: This the model we created ourselves without any pre-trained weights and tested with various features. The model consisted of a 24,48,64 layer CNN layer, 64 LSTM Cells connected to 1024,512 nodes 2 Fully connected layers followed by 2 output nodes. <br />
 
 We used various features: <br />
 a. Cropped Faces Frame Sequences<br />
 b. Laplacian Filter <br />
+
+![](https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfake_2.png)
 
 5. Xception + 2 Dense Layers: 
 
 
 ## Results
 
-CNN + LSTM Result: 
+**CNN + LSTM Result:** 
 
 We trained the model on 300 videos with 40 frames from each video. First, we trained on cropped faces sequences and laplacian filter 
 
-Without Normalization: 
-For Cropped Faces, the accuracy was limited to 53%
-With Laplacian Filter, the accuracy increased to 60%
+**Without Normalization: **
+For Cropped Faces, the accuracy was limited to _53%_
+With Laplacian Filter, the accuracy increased to _60%_
  
 With Normalization: 
 
