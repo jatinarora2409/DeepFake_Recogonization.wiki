@@ -117,8 +117,7 @@ With Laplacian Filter, the accuracy increased to _60%_
 *NOTE: Laplacian filter can be handy in creating feature vectors when detecting frames for forgery* 
  
 **InceptionV3 + 2 Dense Layers Results:**
-The model over-fits the training set of 24000 images presumably because of the larger capacity of the dense layers.
-The models in-fact over-fit all the three training scenarios which is expected given our limited training set.
+The model over-fits the training set of 24000 images presumably because of the larger capacity of the dense layers.The models in-fact over-fit all the three training scenarios which are expected given our limited training set.
 * Accuracy: 75%
 * Precision: 66%
 * Recall: 82%
@@ -133,6 +132,7 @@ The models in-fact over-fit all the three training scenarios which is expected g
 * Precision: 74%
 * Recall: 89%
 
+## Analysis 
 FaceNet seems to do a better job at classifying deepfakes with Recall being almost 90%. This is in-line with our requirements that false negatives below - it's okay if some originals are classified as forged but a forged video should be caught by the classifier. The Advantage here seems to be coming from the fact that FaceNet is trained exclusively on images of faces whereas the other two used ImageNet for training which encompasses all categories of images.  
 All three models over-fit to almost 100% accuracy on the training data within 20 epochs but the validation accuracy surprisingly doesn't go down. This hints at a large untapped capacity of the model and that we're under-feeding the model during training. The accuracy of all the three models should go up either by adding more videos to the training or increasing the number of frames from each video.  
   
@@ -145,5 +145,3 @@ All three models over-fit to almost 100% accuracy on the training data within 20
 
 In future work, we would like to set up a machine learning env online, where researchers can submit scripts to get features out of frames and use those for training learning models. We believe that this product will help FastTrack the research and can be packaged as a product. 
 
-
-## Conclusion 
