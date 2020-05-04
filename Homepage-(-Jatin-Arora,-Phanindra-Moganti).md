@@ -80,8 +80,7 @@ Below is the list of all models, we have run our experiments on. <br />
 
 1. **CNN** -  The model consists of 3 layers, 64 filters, 32 filters, and an output layer of 2 nodes. Different features used with the CNN model <br />
 a. Cropped Faces Frames<br />
-b. Peak to Signal Noise Ratio Frames<br />
-c. Laplacian Filter Frames<br />
+b. Laplacian Filter Frames<br />
  
 2. **RNN** - **We used the model ResNet50.** We tested with the  feature of a sequence of 40 frames Cropped Faces from each video
 
