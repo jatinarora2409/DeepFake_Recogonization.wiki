@@ -116,19 +116,19 @@ With Laplacian Filter, the accuracy increased to _60%_
  
 **InceptionV3 + 2 Dense Layers Results:**
 The model over-fits the training set of 24000 images presumably because of the larger capacity of the dense layers. The models in-fact over-fit all the three training scenarios which are expected given our limited training set.
-* Accuracy: 75%
-* Precision: 66%
-* Recall: 82%
+* **Accuracy: 75%**
+* **Precision: 66%**
+* **Recall: 82%**
 
 **Xception + 2 Dense Layers Results:** 
-* Accuracy: 72%
-* Precision: 65%
-* Recall: 71%
+* **Accuracy: 72%**
+* **Precision: 65%**
+* **Recall: 71%**
 
 **FaceNet + 2 Dense Layers Results**
 * **Accuracy: 82%**
 * **Precision: 74%**
-* **Recall: 89%
+* **Recall: 89%**
 
 ## Analysis 
 FaceNet seems to do a better job at classifying deepfakes with Recall being almost 90%. This is in-line with our requirements that false negatives below - it's okay if some originals are classified as forged but a forged video should be caught by the classifier. The Advantage here seems to be coming from the fact that FaceNet is trained exclusively on images of faces whereas the other two used ImageNet for training which encompasses all categories of images.  
