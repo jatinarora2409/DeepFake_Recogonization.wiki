@@ -125,7 +125,7 @@ The models in-fact over-fit all the three training scenarios which is expected g
 
 **Xception + 2 Dense Layers Results:** 
 * Accuracy: 72%
-* Precision: %65
+* Precision: 65%
 * Recall: 71%
 
 **FaceNet + 2 Dense Layers Results**
