@@ -95,11 +95,12 @@ b. Laplacian Filter <br />
 Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
 
-4. **InceptionV3 + 2 Dense Layers**: We used a pre-trained on ImageNet InceptionV3 to get a 2048 length vector from each image frame. We tested the model with Cropped Sequence of Face Frames with normalization
+4. **InceptionV3 + 2 Dense Layers**: We used a pre-trained model on ImageNet called InceptionV3 to extract a 2048 length vector from each image frame. We tested the model with Cropped Sequence of Face Frames with normalization. The 2 dense layers include a 2048 unit layer with ReLu activation and a 12 unit layer with sigmoid activation.
+ 
 
-5. **Xception + 2 Dense Layers:** 
+5. **Xception + 2 Dense Layers:** We used a pre-trained model on ImageNet called Xception to extract a 2048 length vector from each image frame. We tested the model with Cropped Sequence of Face Frames with normalization. The 2 dense layers include a 2048 unit layer with ReLu activation and a 12 unit layer with sigmoid activation.
 
-6. **FaceNet + 2 Dense Layers:** 
+6. **FaceNet + 2 Dense Layers:** We used a pre-trained model on LFW called FaceNet to extract a 128 length vector from each image frame. We tested the model with Cropped Sequence of Face Frames with normalization. The 2 dense layers include a 128 unit layer with ReLu activation and a 10 unit layer with sigmoid activation.
 
 
 ## Results
@@ -118,9 +119,10 @@ We trained the model on 300 videos with 40 frames from each video. First, we tra
 For Cropped Faces, the accuracy was limited to _53%_
 With Laplacian Filter, the accuracy increased to _60%_
  
-**With Normalization:**
+**With Normalization:** Trained on frames from 2000 videos, 1000 original and 1000 forged, 20 epochs.
 
 **InceptionV3 + 2 Dense Layers Results:**
+
 
 **Xception + 2 Dense Layers Results:** 
 
