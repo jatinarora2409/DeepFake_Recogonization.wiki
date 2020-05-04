@@ -95,25 +95,21 @@ b. Laplacian Filter <br />
 Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
 
-4. **InceptionV3 + 2 Dense Layers**: We used a pre-trained model on ImageNet called InceptionV3 to extract a 2048 length vector from each image frame. We tested the model with Cropped Sequence of Face Frames with normalization. The 2 dense layers include a 2048 unit layer with ReLu activation and a 12 unit layer with sigmoid activation.
+4. **InceptionV3 + 2 Dense Layers**: We used a pre-trained model on ImageNet called InceptionV3 to extract a 2048 length vector from each image frame. We tested the model with the Cropped Sequence of Face Frames with normalization. The 2 dense layers include a 2048 unit layer with ReLu activation and a 12 unit layer with sigmoid activation.
  
 
-5. **Xception + 2 Dense Layers:** We used a pre-trained model on ImageNet called Xception to extract a 2048 length vector from each image frame. We tested the model with Cropped Sequence of Face Frames with normalization. The 2 dense layers include a 2048 unit layer with ReLu activation and a 12 unit layer with sigmoid activation.
+5. **Xception + 2 Dense Layers:** We used a pre-trained model on ImageNet called Xception to extract a 2048 length vector from each image frame. We tested the model with the Cropped Sequence of Face Frames with normalization. The 2 dense layers include a 2048 unit layer with ReLu activation and a 12 unit layer with sigmoid activation.
 
-6. **FaceNet + 2 Dense Layers:** We used a pre-trained model on LFW called FaceNet to extract a 128 length vector from each image frame. We tested the model with Cropped Sequence of Face Frames with normalization. The 2 dense layers include a 128 unit layer with ReLu activation and a 10 unit layer with sigmoid activation.
+6. **FaceNet + 2 Dense Layers:** We used a pre-trained model on LFW called FaceNet to extract a 128 length vector from each image frame. We tested the model with the Cropped Sequence of Face Frames with normalization. The 2 dense layers include a 128 unit layer with ReLu activation and a 10 unit layer with sigmoid activation.
 
 
 ## Results
 
-**CNN Results:**
-
-
-**RNN Results:**
-
+Basic 3 layer CNN RNN Results: We trained the models on 300 videos with 80 frames from each video ( 24000 images/frames). The accuracy for both the models hovered around 53-55%. 
 
 **CNN + LSTM Result:** 
 
-We trained the model on 300 videos with 40 frames from each video. First, we trained on cropped faces sequences and laplacian filter 
+We trained the model on 300 videos with 40 frames from each video (12000 images/frames). First, we trained on cropped faces sequences and laplacian filter 
 
 For Cropped Faces, the accuracy was limited to _53%_
 With Laplacian Filter, the accuracy increased to _60%_
@@ -123,22 +119,22 @@ With Laplacian Filter, the accuracy increased to _60%_
 **InceptionV3 + 2 Dense Layers Results:**
 The model over-fits the training set of 24000 images presumably because of the larger capacity of the dense layers.
 The models in-fact over-fit all the three training scenarios which is expected given our limited training set.
-* Accuracy: 0.75
-* Precision: 0.66
-* Recall: 0.82
+* Accuracy: 75%
+* Precision: 66%
+* Recall: 82%
 
 **Xception + 2 Dense Layers Results:** 
-* Accuracy: 0.72
-* Precision: 0.65
-* Recall: 0.71
+* Accuracy: 72%
+* Precision: %65
+* Recall: 71%
 
 **FaceNet + 2 Dense Layers Results**
-* Accuracy: 0.82
-* Precision: 0.74
-* Recall: 0.89
+* Accuracy: 82%
+* Precision: 74%
+* Recall: 89%
 
-FaceNet seems to do a better job at classifying deepfakes with Recall being almost 90%. This is in-line with our requirements that false negatives be low - it's okay if some originals are classified as forged but a forged video should be caught by the classifier. The Advantage here seems to be coming from the fact that FaceNet is trained exclusively on images of faces whereas the other two used ImageNet for training which encompasses all categories of images.  
-All three models over-fit to almost 100% accuracy on the training data within 20 epochs but the validation accuracy surprisingly doesn't go down. This hints at large untapped capacity of the model and that we're under-feeding the model during training. The accuracy of all the three models should go up either by adding more videos to the training or increasing the number of frames from each video.  
+FaceNet seems to do a better job at classifying deepfakes with Recall being almost 90%. This is in-line with our requirements that false negatives below - it's okay if some originals are classified as forged but a forged video should be caught by the classifier. The Advantage here seems to be coming from the fact that FaceNet is trained exclusively on images of faces whereas the other two used ImageNet for training which encompasses all categories of images.  
+All three models over-fit to almost 100% accuracy on the training data within 20 epochs but the validation accuracy surprisingly doesn't go down. This hints at a large untapped capacity of the model and that we're under-feeding the model during training. The accuracy of all the three models should go up either by adding more videos to the training or increasing the number of frames from each video.  
   
 
 
