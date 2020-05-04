@@ -105,19 +105,17 @@ Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
 ## Results
 
-**Basic 3 layer CNN RNN Results**: We trained the models on 300 videos with 80 frames from each video ( 24000 images/frames). The accuracy for both the models hovered around 53-55%. 
+**Basic 3 layer CNN RNN Results**: 
+We trained the models on 300 videos with 80 frames from each video ( 24000 images/frames). The accuracy for both the models hovered around 53-55%. 
 
 **CNN + LSTM Result:** 
-
 We trained the model on 300 videos with 40 frames from each video (12000 images/frames). First, we trained on cropped faces sequences and laplacian filter 
-
 For Cropped Faces, the accuracy was limited to _53%_
 With Laplacian Filter, the accuracy increased to _60%_
-
 *NOTE: Laplacian filter can be handy in creating feature vectors when detecting frames for forgery* 
  
 **InceptionV3 + 2 Dense Layers Results:**
-The model over-fits the training set of 24000 images presumably because of the larger capacity of the dense layers.The models in-fact over-fit all the three training scenarios which are expected given our limited training set.
+The model over-fits the training set of 24000 images presumably because of the larger capacity of the dense layers. The models in-fact over-fit all the three training scenarios which are expected given our limited training set.
 * Accuracy: 75%
 * Precision: 66%
 * Recall: 82%
@@ -128,9 +126,9 @@ The model over-fits the training set of 24000 images presumably because of the l
 * Recall: 71%
 
 **FaceNet + 2 Dense Layers Results**
-* Accuracy: 82%
-* Precision: 74%
-* Recall: 89%
+*** Accuracy: 82%**
+*** Precision: 74%**
+*** Recall: 89%**
 
 ## Analysis 
 FaceNet seems to do a better job at classifying deepfakes with Recall being almost 90%. This is in-line with our requirements that false negatives below - it's okay if some originals are classified as forged but a forged video should be caught by the classifier. The Advantage here seems to be coming from the fact that FaceNet is trained exclusively on images of faces whereas the other two used ImageNet for training which encompasses all categories of images.  
