@@ -98,8 +98,16 @@ Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
 5. Xception + 2 Dense Layers: 
 
+6. FaceNet + 2 Dense: 
+
 
 ## Results
+
+**CNN Results:**
+
+
+**RNN Results:**
+
 
 **CNN + LSTM Result:** 
 
@@ -109,7 +117,12 @@ We trained the model on 300 videos with 40 frames from each video. First, we tra
 For Cropped Faces, the accuracy was limited to _53%_
 With Laplacian Filter, the accuracy increased to _60%_
  
-With Normalization: 
+**With Normalization:**
+
+
+
+
+
 
 
 
