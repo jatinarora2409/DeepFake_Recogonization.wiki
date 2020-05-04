@@ -83,7 +83,7 @@ a. Cropped Faces Frames<br />
 b. Peak to Signal Noise Ratio Frames<br />
 c. Laplacian Filter Frames<br />
  
-2. **RNN** -n**We used the model ResNet50.** We tested with the  feature of a sequence of 40 frames Cropped Faces from each video
+2. **RNN** - **We used the model ResNet50.** We tested with the  feature of a sequence of 40 frames Cropped Faces from each video
 
 3. **CNN + LSTM**: This the model we created ourselves without any pre-trained weights and tested with various features. The model consisted of a 24,48,64 layer CNN layer, 64 LSTM Cells connected to 1024,512 nodes 2 Fully connected layers followed by 2 output nodes. <br />
 
