@@ -115,12 +115,11 @@ Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
 We trained the model on 300 videos with 40 frames from each video. First, we trained on cropped faces sequences and laplacian filter 
 
-**Without Normalization:**
 For Cropped Faces, the accuracy was limited to _53%_
 With Laplacian Filter, the accuracy increased to _60%_
- 
-**With Normalization:** Trained on frames from 2000 videos, 1000 original and 1000 forged, 20 epochs.
 
+*NOTE: Laplacian filter can be handy in creating feature vectors when detecting frames for forgery* 
+ 
 **InceptionV3 + 2 Dense Layers Results:**
 The model over-fits the training set of 24000 images presumably because of the larger capacity of the dense layers.
 The models in-fact over-fit all the three training scenarios which is expected given our limited training set.
