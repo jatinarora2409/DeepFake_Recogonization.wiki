@@ -105,7 +105,7 @@ Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
 We trained the model on 300 videos with 40 frames from each video. First, we trained on cropped faces sequences and laplacian filter 
 
-**Without Normalization: **
+**Without Normalization:**
 For Cropped Faces, the accuracy was limited to _53%_
 With Laplacian Filter, the accuracy increased to _60%_
  
