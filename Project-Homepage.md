@@ -48,15 +48,12 @@ Once we have the encoder and both the decoders, we use the face from the video f
 With the popularity gained by deepfakes, it has attracted many researchers and top companies with likes of Google, Facebook, Amazon.
 
 1. A good amount of research in the last two-three years has been focused on the facial artifacts of a person’s face. Lead-ing Research in UC Berkeley and USC is on the same lines, recognizing the speaking and movement pattern of a single in-dividual from her true videos and comparing the model with questionable videos to check its authenticity. 
+They do not aim to generalize the solution. The research is based on learning the moment of a single person. This protects a specific person. 
 Reference: https://www.ischool.berkeley.edu/news/2019/uc-berkeley-researchers-creating-deepfake-detection-software-newsrooms
 
-They do not aim to generalize the solution. The research is based on learning the moment of a single person. This protects a specific person. 
-
-A Kaggle competition on deepfake detection has just ended. The results will probably reveal a new SOA in a few days
-Reference: https://www.kaggle.com/c/deepfake-detection-challenge
-
+2. A Kaggle competition on deepfake detection has just ended. The results will probably reveal a new SOA in a few days
 Current SOA are all Deep Neural Networks. Most of the manipulated videos are compressed, which tends to obscure any artifacts leftover by the manipulation. Standard Image forensics techniques yield very poor results. ‘SOA’ for the FaceForensics++ dataset is 94%, but models provided by them don’t actually perform that good. Fine-tuning to reach that performance not revealed by them.
-
+Reference: https://www.kaggle.com/c/deepfake-detection-challenge
 
 ## Dataset
 
