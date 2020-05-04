@@ -60,7 +60,7 @@ Reference: https://www.kaggle.com/c/deepfake-detection-challenge
 For our project, we used the dataset from FaceForencis
 Reference: https://github.com/ondyari/FaceForensics/tree/master/dataset 
 
-The dataset includes 977 downloaded videos from youtube, 1000 original extracted sequences that contain an unobstructed face that can be easily tracked, as well as their manipulated versions using our four methods: Deepfakes, Face2Face, FaceSwap, and NeuralTextures. **For our experiments, we used the original video sequences, and the deepfake method created dataset. **
+The dataset includes 977 downloaded videos from youtube, 1000 original extracted sequences that contain an unobstructed face that can be easily tracked, as well as their manipulated versions using our four methods: Deepfakes, Face2Face, FaceSwap, and NeuralTextures. **For our experiments, we used the original video sequences, and the deepfake method created dataset.**
 
 ## Experiments 
 
