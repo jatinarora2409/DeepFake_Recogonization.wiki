@@ -65,11 +65,20 @@ The dataset includes 977 downloaded videos from youtube, 1000 original extracted
 ## Experiments
 
 For our experiments, we explored various deep learning models. We used the Convolutional Neural Network as well as 
-Recurrent Neural Network. Below is the list of all models, we have ran our experiments on.
+Recurrent Neural Network. 
+
+We used the face-recognition library to find the faces in the frames and cropped them. 
+Reference: https://github.com/ageitgey/face_recognition
+![](https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfake_3.png)
+
+We used OpenCV library for Laplacian filters, normalization, etc. 
+Reference https://pypi.org/project/opencv-python/
+
+Below is the list of all models, we have run our experiments on. <br />
 
 ### Models Tested 
 
-1. CNN - We passed 40 frames/video from 10 videos with each frame labeled separately. The model consists of 3 layers, 64 filters, 32 filters, and an output layer of 2 nodes. Different features used with the CNN model <br />
+1. CNN - We passed 40 frames/videos from 10 videos with each frame labeled separately. The model consists of 3 layers, 64 filters, 32 filters, and an output layer of 2 nodes. Different features used with the CNN model <br />
 a. Cropped Faces Frames<br />
 b. Peak to Signal Noise Ratio Frames<br />
 c. Laplacian Filter Frames<br />
@@ -78,21 +87,29 @@ c. Laplacian Filter Frames<br />
 
 3. InceptionV3 + LSTM: We used a pre-trained on ImageNet InceptionV3 to get a 2048 length vector from each image frame and passed it to 12 LSTM cells. We tested the model with Cropped Sequence of Face Frames
 
-4. CNN + LSTM: This the model we created ourselves without any pre-trained weights and tested with various features. The model consisted of a 24,48,64 layer CNN layer, 64 LSTM Cells connected 1024 node Fully Connected Layer, followed by 2 output nodes. We used various features: <br />
+4. CNN + LSTM: This the model we created ourselves without any pre-trained weights and tested with various features. The model consisted of a 24,48,64 layer CNN layer, 64 LSTM Cells connected 1024 node Fully Connected Layer, followed by 2 output nodes. 
+
+![](https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfake_2.png)
+
+We used various features: <br />
 a. Cropped Faces Frame Sequences<br />
 b. Laplacian Filter <br />
 
-
 5. Xception + 2 Dense Layers: 
 
+
 ## Results
-Due to limited Resources with only 1 GPU available, we were able to do 
+Due to limited Resources with only 1 GPU available, we were able to train on limited number of videos only. We trained the InceptionV3+LSTM model and 
 
 Results 
 * We trained LST
 
 ## Difficulties and Challenges
 
+We faced numerous difficulties 
+
 ## Future Work
+
+We were limited by the time and res
 
 ## Conclusion 
