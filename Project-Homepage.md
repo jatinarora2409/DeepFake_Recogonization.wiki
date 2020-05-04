@@ -85,9 +85,7 @@ c. Laplacian Filter Frames<br />
  
 2. **RNN** - Similar to CNN Model, we used 10 videos only for training with labeling each video as deepfake or original. **We used the model ResNet50.** We tested with the  feature of a sequence of 40 frames Cropped Faces from each video
 
-3. **InceptionV3 + LSTM**: We used a pre-trained on ImageNet InceptionV3 to get a 2048 length vector from each image frame and passed it to 12 LSTM cells. We tested the model with Cropped Sequence of Face Frames
-
-4. **CNN + LSTM**: This the model we created ourselves without any pre-trained weights and tested with various features. The model consisted of a 24,48,64 layer CNN layer, 64 LSTM Cells connected to 1024,512 nodes 2 Fully connected layers followed by 2 output nodes. <br />
+3. **CNN + LSTM**: This the model we created ourselves without any pre-trained weights and tested with various features. The model consisted of a 24,48,64 layer CNN layer, 64 LSTM Cells connected to 1024,512 nodes 2 Fully connected layers followed by 2 output nodes. <br />
 
 We used various features: <br />
 a. Cropped Faces Frame Sequences<br />
@@ -96,9 +94,12 @@ b. Laplacian Filter <br />
 ![](https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfake_2.png)
 Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
-5. Xception + 2 Dense Layers: 
 
-6. FaceNet + 2 Dense: 
+4. **InceptionV3 + 2 Dense Layers**: We used a pre-trained on ImageNet InceptionV3 to get a 2048 length vector from each image frame. We tested the model with Cropped Sequence of Face Frames with normalization
+
+5. **Xception + 2 Dense Layers:** 
+
+6. **FaceNet + 2 Dense Layers:** 
 
 
 ## Results
@@ -119,8 +120,11 @@ With Laplacian Filter, the accuracy increased to _60%_
  
 **With Normalization:**
 
+**InceptionV3 + 2 Dense Layers Results:**
 
+**Xception + 2 Dense Layers Results:** 
 
+**FaceNet + 2 Dense Layers Results**
 
 
 
