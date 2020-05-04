@@ -105,7 +105,7 @@ Image Reference: https://engineering.purdue.edu/~dgueraco/content/deepfake.pdf
 
 ## Results
 
-Basic 3 layer CNN RNN Results: We trained the models on 300 videos with 80 frames from each video ( 24000 images/frames). The accuracy for both the models hovered around 53-55%. 
+**Basic 3 layer CNN RNN Results**: We trained the models on 300 videos with 80 frames from each video ( 24000 images/frames). The accuracy for both the models hovered around 53-55%. 
 
 **CNN + LSTM Result:** 
 
