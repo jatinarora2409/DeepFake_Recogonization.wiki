@@ -133,7 +133,45 @@ The model over-fits the training set of 24000 images presumably because of the l
 ## Analysis 
 FaceNet seems to do a better job at classifying deepfakes with Recall being almost 90%. This is in-line with our requirements that false negatives below - it's okay if some originals are classified as forged but a forged video should be caught by the classifier. The Advantage here seems to be coming from the fact that FaceNet is trained exclusively on images of faces whereas the other two used ImageNet for training which encompasses all categories of images.  
 All three models over-fit to almost 100% accuracy on the training data within 20 epochs but the validation accuracy surprisingly doesn't go down. This hints at a large untapped capacity of the model and that we're under-feeding the model during training. The accuracy of all the three models should go up either by adding more videos to the training or increasing the number of frames from each video.  
+<table>
+ <tr>
+    <td> <img src="https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfakeresults/IMG-20200504-WA0044.jpg" alt="Drawing" style="width: 100px;"/> </td>
+    <td> <img src="https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfakeresults/IMG-20200504-WA0043.jpg" alt="Drawing" style="width: 100px;"/> </td>
+    </tr>
+</table>  
+The left image is sourced from the original video and the right from the forged video. The forged image is fed to the model and it correctly predicts that it is a fake with probability 0.98.  
   
+
+<table>
+ <tr>
+    <td> <img src="https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfakeresults/IMG-20200504-WA0045.jpg" alt="Drawing" style="width: 100px;"/> </td>
+    <td> <img src="https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfakeresults/IMG-20200504-WA0040.jpg" alt="Drawing" style="width: 100px;"/> </td>
+    </tr>
+</table>  
+
+The above is an example of a false negative, the model predicts that the image on the right is not forged (0.23). On visual analysis, the fake does indeed look convincing and thus confused our rather weakly trained model.
+
+  
+
+<table>
+ <tr>
+    <td> <img src="https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfakeresults/IMG-20200504-WA0046.jpg" alt="Drawing" style="width: 100px;"/> </td>
+    <td> <img src="https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfakeresults/IMG-20200504-WA0047.jpg" alt="Drawing" style="width: 100px;"/> </td>
+    </tr>
+</table>  
+
+The model rightly predicts that the image on the right is forged (0.87). It looks like the model on-par with a human observer in identifying forgeries.  
+  
+
+<table>
+ <tr>
+    <td> <img src="https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfakeresults/IMG-20200504-WA0042.jpg" alt="Drawing" style="width: 100px;"/> </td>
+    <td> <img src="https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/deepfakeresults/IMG-20200504-WA0041.jpg" alt="Drawing" style="width: 100px;"/> </td>
+    </tr>
+</table>  
+
+The model gets this one wrong (0.45) although 0.45 is pretty close to the threshold of 0.5. It also looks like the model is not yet relying on sudden gradients on faces which can be seen in the image on the right. This varying skin tone can be a very useful feature to identify forgeries like these which are rather poorly generated.
+
 
 
 ## Difficulties and Challenges
