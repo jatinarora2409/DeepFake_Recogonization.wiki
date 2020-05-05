@@ -189,5 +189,10 @@ In future work, we would like to set up a machine learning env online, where res
 * We Need a much larger dataset to see >90% accuracy, as reported by the FaceForensics team. The dataset may be too constrained in the type of videos though
 * We will need some authentication scheme for videos to catch such forgeries as Deepfakes keep getting better.
 
+# Kaggle Notebooks:
+[Frame Extraction](https://www.kaggle.com/phanindramoganti/cs766-wb1)  
 
+[Xception Training](https://www.kaggle.com/phanindramoganti/cs766-transfer-learning-xception)  
+
+[InceptionV3 Training](https://www.kaggle.com/phanindramoganti/cs766-transfer-learning-inceptionv3)
 
