@@ -185,4 +185,6 @@ In future work, we would like to set up a machine learning env online, where res
 * We Need a much larger dataset to see >90% accuracy, as reported by the FaceForensics team. The dataset may be too constrained in the type of videos though
 * We will need some authentication scheme for videos to catch such forgeries as Deepfakes keep getting better.
 
+## Project Presentation: 
+https://docs.google.com/presentation/d/1kXOYvH12RVMsDP70LUsyE3m3h8UmlLjmGQAuOlr9aPs/edit?usp=sharing
 
