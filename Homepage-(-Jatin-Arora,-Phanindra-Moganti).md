@@ -2,7 +2,7 @@
 
 ## Presentation: 
 Slides: https://docs.google.com/presentation/d/1kXOYvH12RVMsDP70LUsyE3m3h8UmlLjmGQAuOlr9aPs/edit?usp=sharing
-Video: ![](https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/presentation.mp4)
+Video Presentation : https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/presentation.mp4
 
 ## Project Goal
 
