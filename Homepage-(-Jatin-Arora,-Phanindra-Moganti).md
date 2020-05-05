@@ -1,5 +1,9 @@
 # Deepfake Detection using Deep learning 
 
+## Presentation: 
+Slides: https://docs.google.com/presentation/d/1kXOYvH12RVMsDP70LUsyE3m3h8UmlLjmGQAuOlr9aPs/edit?usp=sharing
+Video: ![](https://github.com/jatinarora2409/DeepFake_Recogonization/blob/master/presentation.mp4)
+
 ## Project Goal
 
 **To explore different computer vision methods coupled with deep learning networks to find patterns and inconsistencies in the deepfake videos**
@@ -185,6 +189,5 @@ In future work, we would like to set up a machine learning env online, where res
 * We Need a much larger dataset to see >90% accuracy, as reported by the FaceForensics team. The dataset may be too constrained in the type of videos though
 * We will need some authentication scheme for videos to catch such forgeries as Deepfakes keep getting better.
 
-## Project Presentation: 
-https://docs.google.com/presentation/d/1kXOYvH12RVMsDP70LUsyE3m3h8UmlLjmGQAuOlr9aPs/edit?usp=sharing
+
 
